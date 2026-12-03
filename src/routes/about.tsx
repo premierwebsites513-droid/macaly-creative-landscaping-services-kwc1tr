@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { canonicalUrl } from '../lib/canonical-url'
-import siteMetadata from '../metadata.json'
+import { pageHead } from '../lib/seo'
 import { brandAssets, business } from '../lib/site'
 import { PageShell } from '../components/site/page-shell'
 import {
@@ -16,19 +15,8 @@ import {
   ToolsIcon,
 } from '../components/site/icons'
 
-const meta = siteMetadata['/about']
-
 export const Route = createFileRoute('/about')({
-  head: () => {
-    const canonical = canonicalUrl('/about')
-    return {
-      meta: [
-        { title: meta.title },
-        { name: 'description', content: meta.description },
-      ],
-      links: canonical ? [{ rel: 'canonical', href: canonical }] : [],
-    }
-  },
+  head: () => pageHead('/about'),
   component: AboutPage,
 })
 
@@ -85,7 +73,7 @@ function AboutPage() {
             A Belvidere family business built on hard work.
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-cream/70">
-            Creative Hardscape &amp; Landscape is family owned and operated out of Belvidere,
+            Creative Landscape is family owned and operated out of Belvidere,
             Illinois. We take care of properties here and in the communities around us, with a crew
             that would rather do the job right than do it fast.
           </p>
@@ -144,7 +132,7 @@ function AboutPage() {
             <figure className="overflow-hidden rounded-lg border border-line-soft bg-white p-4">
               <img
                 src={brandAssets.logoCard}
-                alt="Creative Hardscape & Landscape logo"
+                alt="Creative Landscape logo"
                 className="mx-auto h-auto w-full max-w-xs object-contain"
               />
             </figure>

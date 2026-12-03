@@ -1,25 +1,13 @@
 import { useEffect, useMemo, useState } from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { canonicalUrl } from '../lib/canonical-url'
-import siteMetadata from '../metadata.json'
+import { pageHead } from '../lib/seo'
 import { business } from '../lib/site'
 import { projects } from '../lib/projects'
 import { PageShell } from '../components/site/page-shell'
 import { ArrowIcon, CloseIcon, PhoneIcon } from '../components/site/icons'
 
-const meta = siteMetadata['/work']
-
 export const Route = createFileRoute('/work')({
-  head: () => {
-    const canonical = canonicalUrl('/work')
-    return {
-      meta: [
-        { title: meta.title },
-        { name: 'description', content: meta.description },
-      ],
-      links: canonical ? [{ rel: 'canonical', href: canonical }] : [],
-    }
-  },
+  head: () => pageHead('/work'),
   component: WorkPage,
 })
 

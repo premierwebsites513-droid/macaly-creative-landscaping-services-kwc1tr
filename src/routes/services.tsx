@@ -1,22 +1,10 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { canonicalUrl } from '../lib/canonical-url'
-import siteMetadata from '../metadata.json'
+import { pageHead } from '../lib/seo'
 import { PageShell } from '../components/site/page-shell'
 import { ComingSoon, PlannedList } from '../components/site/coming-soon'
 
-const meta = siteMetadata['/services']
-
 export const Route = createFileRoute('/services')({
-  head: () => {
-    const canonical = canonicalUrl('/services')
-    return {
-      meta: [
-        { title: meta.title },
-        { name: 'description', content: meta.description },
-      ],
-      links: canonical ? [{ rel: 'canonical', href: canonical }] : [],
-    }
-  },
+  head: () => pageHead('/services'),
   component: ServicesPage,
 })
 

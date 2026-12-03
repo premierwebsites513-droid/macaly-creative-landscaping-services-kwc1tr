@@ -1,24 +1,12 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { canonicalUrl } from '../lib/canonical-url'
-import siteMetadata from '../metadata.json'
+import { pageHead } from '../lib/seo'
 import { business } from '../lib/site'
 import { PageShell } from '../components/site/page-shell'
 import { EstimateForm } from '../components/site/estimate-form'
 import { ArrowIcon, ClockIcon, MailIcon, PhoneIcon, PinIcon } from '../components/site/icons'
 
-const meta = siteMetadata['/contact']
-
 export const Route = createFileRoute('/contact')({
-  head: () => {
-    const canonical = canonicalUrl('/contact')
-    return {
-      meta: [
-        { title: meta.title },
-        { name: 'description', content: meta.description },
-      ],
-      links: canonical ? [{ rel: 'canonical', href: canonical }] : [],
-    }
-  },
+  head: () => pageHead('/contact'),
   component: ContactPage,
 })
 

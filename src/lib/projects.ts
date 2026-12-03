@@ -57,14 +57,14 @@ export const projects: Project[] = [
   {
     id: 'project-seven',
     src: 'https://assets.macaly-user-data.dev/cdn-cgi/image/format=webp,width=2000,height=2000,fit=scale-down,quality=90,anim=true/g05x177lgj2cxwbvvhogd3py/kwc1trvu88j5yko8vlrh5o4n/yQg5agkq3KsHtu_VJD1Yn.jpeg',
-    alt: 'Completed outdoor landscaping project by Creative Hardscape & Landscape',
+    alt: 'Completed outdoor landscaping project by Creative Landscape',
     title: 'Finished outdoor project',
     service: 'Property care',
   },
   {
     id: 'project-eight',
     src: 'https://assets.macaly-user-data.dev/cdn-cgi/image/format=webp,width=2000,height=2000,fit=scale-down,quality=90,anim=true/g05x177lgj2cxwbvvhogd3py/kwc1trvu88j5yko8vlrh5o4n/gJJgtvkm5fH5-Hz1s9HNl.jpeg',
-    alt: 'Completed outdoor landscaping project by Creative Hardscape & Landscape',
+    alt: 'Completed outdoor landscaping project by Creative Landscape',
     title: 'Finished outdoor project',
     service: 'Property care',
   },

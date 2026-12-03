@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { canonicalUrl } from '../lib/canonical-url'
-import siteMetadata from '../metadata.json'
-import { business } from '../lib/site'
+import { business, brandAssets } from '../lib/site'
+import { SITE_NAME, SITE_URL, pageHead, socialImageFor } from '../lib/seo'
 import { projects } from '../lib/projects'
 import { PageShell } from '../components/site/page-shell'
 import { EstimateForm } from '../components/site/estimate-form'
@@ -26,25 +25,75 @@ import {
   ToolsIcon,
 } from '../components/site/icons'
 
-const homepageMeta = siteMetadata['/']
+const HERO_IMAGE =
+  'https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/HsZq2pPlXoxbVS6t514ER/hero-1600-Eon1sqZU.webp'
+const HERO_IMAGE_SMALL =
+  'https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/lnoft5Iw2v0jYTfu-s5VH/hero-1000-9QLbseO1.webp'
+
+const homeHead = pageHead('/')
+
+const siteSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: `${SITE_URL}/`,
+      logo: brandAssets.logoCard,
+      image: socialImageFor('/'),
+      description:
+        'Family owned landscaping company based in Belvidere, Illinois, serving the surrounding communities with lawn care, sod, patios, concrete, cleanups and snow removal.',
+      telephone: business.phoneDisplay,
+      email: business.email,
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Belvidere',
+        addressRegion: 'IL',
+        addressCountry: 'US',
+      },
+      areaServed: [
+        'Belvidere',
+        'Rockford',
+        'Loves Park',
+        'Machesney Park',
+        'Cherry Valley',
+        'Poplar Grove',
+        'Capron',
+        'Garden Prairie',
+        'Caledonia',
+        'Rockton',
+        'Roscoe',
+        'Marengo',
+      ].map((town) => ({ '@type': 'City', name: `${town}, IL` })),
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
+      name: SITE_NAME,
+      inLanguage: 'en-US',
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+  ],
+}
 
 export const Route = createFileRoute('/')({
-  head: () => {
-    const canonical = canonicalUrl('/')
-
-    return {
-      meta: [
-        { title: homepageMeta.title },
-        { name: 'description', content: homepageMeta.description },
-      ],
-      links: canonical ? [{ rel: 'canonical', href: canonical }] : [],
-    }
-  },
+  head: () => ({
+    meta: homeHead.meta,
+    links: homeHead.links,
+    scripts: [
+      {
+        type: 'application/ld+json',
+        children: JSON.stringify(siteSchema),
+      },
+    ],
+  }),
   component: HomePage,
 })
 
 const images = {
-  hero: 'https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/0CIQW1pzT83GrpFeam9j2/generated-R79MBrJ7.png',
+  hero: HERO_IMAGE,
   cleanup:
     'https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/hVMJXEoGOx8w-4BpcKqqS/generated-cSKzvlqf.png',
   garden:
@@ -107,7 +156,7 @@ const featuredServices = [
     icon: SodIcon,
   },
   {
-    title: 'Patios & hardscapes',
+    title: 'Patios & walkways',
     body: 'Patios, walkways and sitting areas built to fit the grade of your property and the way you actually use the yard.',
     image: images.patio,
     alt: 'Flagstone patio with a stone fire pit and seat wall at dusk',
@@ -205,9 +254,15 @@ function Hero() {
     <section className="relative isolate overflow-hidden bg-forest-deep text-cream">
       <img
         src={images.hero}
+        srcSet={`${HERO_IMAGE_SMALL} 1000w, ${HERO_IMAGE} 1536w`}
+        sizes="100vw"
         alt="Freshly mowed lawn with mowing stripes leading to a landscaped home at golden hour"
+        width={1536}
+        height={864}
         className="absolute inset-0 h-full w-full object-cover"
         fetchPriority="high"
+        loading="eager"
+        decoding="async"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-forest-deep via-forest-deep/75 to-forest-deep/10" />
       <div className="absolute inset-0 bg-gradient-to-t from-forest-deep via-forest-deep/20 to-forest-deep/45" />
@@ -321,7 +376,7 @@ function Intro() {
             A single crew for the projects most companies split into three.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft">
-            Creative Hardscape &amp; Landscape is a family-run outdoor services company. Roberto runs the crews and
+            Creative Landscape Services is a family-run outdoor services company. Roberto runs the crews and
             the machines, Maria keeps every estimate, schedule and detail straight, and the same
             team handles your spring cleanup, summer lawn, fall haul-away and winter plowing.
           </p>
@@ -493,7 +548,7 @@ function Team() {
           <figure className="self-center">
             <img
               src={images.bobcat}
-              alt="Skid steer loader parked on a graded property after a hardscape project"
+              alt="Skid steer loader parked on a graded property after a landscaping project"
               loading="lazy"
               className="aspect-[4/5] w-full rounded-md object-cover"
             />
