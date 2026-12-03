@@ -1,0 +1,22 @@
+{
+  "/": {
+    "title": "Creative Hardscape & Landscape | Outdoor Services",
+    "description": "Year-round landscaping, cleanups, sod, patios, concrete and Bobcat work in Northern Illinois. Family owned. Free estimates: (815) 519-5984."
+  },
+  "/about": {
+    "title": "About Us | Creative Hardscape & Landscape",
+    "description": "Meet Roberto and Maria Hernandez, the family behind year-round landscaping and outdoor property care in Northern Illinois."
+  },
+  "/services": {
+    "title": "Services | Creative Hardscape & Landscape",
+    "description": "Seasonal cleanups, lawn care, sod, patios, small concrete jobs, straw blankets, snow removal and Bobcat machinery services."
+  },
+  "/work": {
+    "title": "Our Work | Creative Hardscape & Landscape",
+    "description": "Recent sod, straw blanket, landscape bed and concrete projects completed by Creative Hardscape & Landscape in Northern Illinois."
+  },
+  "/contact": {
+    "title": "Contact & Free Estimates | Creative Hardscape",
+    "description": "Request a free estimate from Creative Hardscape & Landscape. Call or text (815) 519-5984, or send your project details online."
+  }
+}

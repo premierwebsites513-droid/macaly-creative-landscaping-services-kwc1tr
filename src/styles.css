@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Archivo:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Brand palette: charcoal gray, warm off-white, safety orange accent */
+  --forest: 25 5% 18%;
+  --forest-deep: 25 8% 11%;
+  --moss: 25 6% 40%;
+  --grass: 24 92% 53%;
+  --grass-soft: 28 95% 66%;
+  --cream: 30 12% 97%;
+  --cream-deep: 30 8% 92%;
+  --ink: 25 8% 12%;
+  --ink-soft: 25 6% 38%;
+  --line-soft: 30 8% 86%;
+
+  --background: 30 12% 97%;
+  --foreground: 25 8% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 25 8% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 25 8% 12%;
+  --primary: 25 5% 18%;
+  --primary-foreground: 30 12% 97%;
+  --secondary: 30 8% 92%;
+  --secondary-foreground: 25 8% 12%;
+  --muted: 30 8% 92%;
+  --muted-foreground: 25 6% 38%;
+  --accent: 24 92% 53%;
+  --accent-foreground: 25 5% 18%;
+  --destructive: 0 72% 42%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 8% 86%;
+  --input: 30 8% 86%;
+  --ring: 25 6% 40%;
+  --chart-1: 25 5% 18%;
+  --chart-2: 24 92% 53%;
+  --chart-3: 25 6% 40%;
+  --chart-4: 30 8% 92%;
+  --chart-5: 25 8% 12%;
+  --radius: 0.25rem;
+  --sidebar: 30 12% 97%;
+  --sidebar-foreground: 25 8% 12%;
+  --sidebar-primary: 25 5% 18%;
+  --sidebar-primary-foreground: 30 12% 97%;
+  --sidebar-accent: 30 8% 92%;
+  --sidebar-accent-foreground: 25 8% 12%;
+  --sidebar-border: 30 8% 86%;
+  --sidebar-ring: 25 6% 40%;
+}
+
+.dark {
+  --forest: 25 6% 12%;
+  --forest-deep: 25 8% 7%;
+  --moss: 28 6% 55%;
+  --grass: 24 92% 56%;
+  --grass-soft: 28 95% 66%;
+  --cream: 25 6% 10%;
+  --cream-deep: 25 6% 14%;
+  --ink: 30 12% 96%;
+  --ink-soft: 28 6% 76%;
+  --line-soft: 25 6% 26%;
+
+  --background: 25 8% 12%;
+  --foreground: 30 12% 97%;
+  --card: 25 6% 14%;
+  --card-foreground: 30 12% 97%;
+  --popover: 25 6% 14%;
+  --popover-foreground: 30 12% 97%;
+  --primary: 30 12% 97%;
+  --primary-foreground: 25 5% 18%;
+  --secondary: 25 6% 20%;
+  --secondary-foreground: 30 12% 97%;
+  --muted: 25 6% 20%;
+  --muted-foreground: 28 6% 76%;
+  --accent: 24 92% 53%;
+  --accent-foreground: 25 5% 18%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 25 6% 26%;
+  --input: 25 6% 26%;
+  --ring: 24 92% 53%;
+  --sidebar: 25 5% 18%;
+  --sidebar-foreground: 30 12% 97%;
+  --sidebar-primary: 24 92% 53%;
+  --sidebar-primary-foreground: 25 5% 18%;
+  --sidebar-accent: 25 6% 20%;
+  --sidebar-accent-foreground: 30 12% 97%;
+  --sidebar-border: 25 6% 26%;
+  --sidebar-ring: 24 92% 53%;
+}
+
+@theme inline {
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+
+  --color-forest: hsl(var(--forest));
+  --color-forest-deep: hsl(var(--forest-deep));
+  --color-moss: hsl(var(--moss));
+  --color-grass: hsl(var(--grass));
+  --color-grass-soft: hsl(var(--grass-soft));
+  --color-cream: hsl(var(--cream));
+  --color-cream-deep: hsl(var(--cream-deep));
+  --color-ink: hsl(var(--ink));
+  --color-ink-soft: hsl(var(--ink-soft));
+  --color-line-soft: hsl(var(--line-soft));
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 10px);
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Editorial helpers */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.hairline {
+  height: 1px;
+  background-color: hsl(var(--line-soft));
+}
+
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image: radial-gradient(hsl(var(--ink) / 0.08) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Staggered entrance */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rise {
+    animation: none;
+  }
+}
+
+/* Hide Vite badge and error messages */
+body vite-error-overlay {
+  display: none;
+}
