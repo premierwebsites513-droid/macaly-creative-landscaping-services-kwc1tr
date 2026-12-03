@@ -1,7 +1,7 @@
 export const business = {
-  name: 'Creative Hardscape & Landscape',
+  name: 'Creative Landscape Services',
   shortName: 'Creative',
-  legalName: 'Creative Hardscape & Landscape',
+  legalName: 'Creative Landscape Services',
   owner: 'Roberto Hernandez',
   secretary: 'Maria Hernandez',
   phoneDisplay: '(815) 519-5984',

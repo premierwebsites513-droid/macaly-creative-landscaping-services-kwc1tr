@@ -18,13 +18,14 @@ import AppConvexProvider from '@/components/convex-client-provider'
 // the CSS into every HTML file).
 import '../styles.css'
 import { business } from '../lib/site'
+import { SITE_NAME, socialImageFor } from '../lib/seo'
 
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LandscapingBusiness',
   name: business.name,
   description:
-    'Family owned hardscape and landscape company based in Belvidere, Illinois, offering lawn care, sod, patios, concrete, cleanups and snow removal across the surrounding communities.',
+    'Family owned landscaping company based in Belvidere, Illinois, offering lawn care, sod, patios, concrete, cleanups and snow removal across the surrounding communities.',
   url: 'https://creativelandscapeservicescom.macaly-app.com/',
   telephone: business.phoneDisplay,
   email: business.email,
@@ -56,6 +57,12 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      { property: 'og:image', content: socialImageFor('/') },
+      { property: 'og:image:width', content: '1200' },
+      { property: 'og:image:height', content: '630' },
+      { property: 'og:site_name', content: SITE_NAME },
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { name: 'twitter:image', content: socialImageFor('/') },
     ],
     links: [
       { rel: 'icon', type: 'image/png', href: '/favicon.png' },

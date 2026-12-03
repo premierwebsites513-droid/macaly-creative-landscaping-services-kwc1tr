@@ -1,22 +1,42 @@
 {
+  "default": {
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
+  },
   "/": {
-    "title": "Creative Hardscape & Landscape | Outdoor Services",
-    "description": "Year-round landscaping, cleanups, sod, patios, concrete and Bobcat work in Northern Illinois. Family owned. Free estimates: (815) 519-5984."
+    "title": "Creative Landscape Services | Outdoor Services",
+    "description": "Year-round landscaping, cleanups, sod, patios, concrete and Bobcat work in Northern Illinois. Family owned. Free estimates: (815) 519-5984.",
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
   },
   "/about": {
-    "title": "About Us | Creative Hardscape & Landscape",
-    "description": "Meet Roberto and Maria Hernandez, the family behind year-round landscaping and outdoor property care in Northern Illinois."
+    "title": "About Us | Creative Landscape Services",
+    "description": "Meet Roberto and Maria Hernandez, the family behind year-round landscaping and outdoor property care in Belvidere, Illinois.",
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
   },
   "/services": {
-    "title": "Services | Creative Hardscape & Landscape",
-    "description": "Seasonal cleanups, lawn care, sod, patios, small concrete jobs, straw blankets, snow removal and Bobcat machinery services."
+    "title": "Services | Creative Landscape Services",
+    "description": "Seasonal cleanups, lawn care, sod, patios, small concrete jobs, straw blankets, snow removal and Bobcat machinery services in Northern Illinois.",
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
   },
   "/work": {
-    "title": "Our Work | Creative Hardscape & Landscape",
-    "description": "Recent sod, straw blanket, landscape bed and concrete projects completed by Creative Hardscape & Landscape in Northern Illinois."
+    "title": "Our Work | Creative Landscape Services",
+    "description": "Recent sod, straw blanket, landscape bed and concrete projects completed by Creative Landscape Services in Belvidere and nearby towns.",
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
   },
   "/contact": {
-    "title": "Contact & Free Estimates | Creative Hardscape",
-    "description": "Request a free estimate from Creative Hardscape & Landscape. Call or text (815) 519-5984, or send your project details online."
+    "title": "Contact & Free Estimates | Creative Landscape Services",
+    "description": "Request a free estimate from Creative Landscape Services. Call or text (815) 519-5984, or send your project details online.",
+    "openGraph": {
+      "images": "https://assets.macaly-user-data.dev/ohoh637e9uxpx2cu44fljqh4/kwc1trvu88j5yko8vlrh5o4n/-ecLqpn2RE6c5fXkfbGhP/og-image-s0DQASbZ.jpg"
+    }
   }
 }

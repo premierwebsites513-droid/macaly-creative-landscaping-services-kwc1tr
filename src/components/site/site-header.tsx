@@ -34,7 +34,7 @@ export function SiteHeader() {
               Creative
             </span>
             <span className="mt-1 block text-[0.5rem] font-semibold uppercase tracking-[0.2em] text-cream/60 sm:text-[0.55rem] sm:tracking-[0.24em]">
-              Hardscape &amp; Landscape
+              Landscape Services
             </span>
           </span>
         </Link>

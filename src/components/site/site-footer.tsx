@@ -11,19 +11,19 @@ export function SiteFooter() {
             <div className="flex items-center gap-3">
               <img
                 src={brandAssets.logoEmblem}
-                alt="Creative Hardscape & Landscape logo"
+                alt="Creative Landscape logo"
                 className="h-12 w-12 rounded-[3px] object-cover ring-1 ring-cream/20"
               />
               <span>
                 <span className="block font-display text-2xl leading-none">Creative</span>
                 <span className="mt-1.5 block text-[0.55rem] font-semibold uppercase tracking-[0.24em] text-cream/55">
-                  Hardscape &amp; Landscape
+                  Landscape Services
                 </span>
               </span>
             </div>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-cream/65">
               A family-run outdoor property company serving Northern Illinois in every season.
-              Cleanups, lawns, hardscapes, sod, concrete and machine work, all handled by one
+              Cleanups, lawns, landscaping, sod, concrete and machine work, all handled by one
               trusted crew.
             </p>
             <p className="mt-6 text-[0.65rem] font-semibold uppercase tracking-[0.22em] text-grass">
