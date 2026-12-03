@@ -53,8 +53,8 @@ function ContactPage() {
               Request a free estimate
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">
-              Fill in the details below. We prepare your request, then you send it by email or call
-              us and we take it from there.
+              Fill in the details below and send it straight to our office. We call back with a
+              clear written price, or call us now and we take it by phone.
             </p>
             <div className="mt-8">
               <EstimateForm />

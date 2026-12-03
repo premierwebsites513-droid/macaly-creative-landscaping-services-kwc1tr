@@ -1,6 +1,6 @@
 import { v } from "convex/values"
 
-import { internalQuery, mutation } from "./_generated/server"
+import { internalMutation, internalQuery, mutation } from "./_generated/server"
 
 const MAX_NAME = 120
 const MAX_PHONE = 40
@@ -58,5 +58,14 @@ export const countAll = internalQuery({
   handler: async (ctx) => {
     const rows = await ctx.db.query("estimateRequests").take(1000)
     return rows.length
+  },
+})
+
+export const remove = internalMutation({
+  args: { id: v.id("estimateRequests") },
+  returns: v.null(),
+  handler: async (ctx, { id }) => {
+    await ctx.db.delete("estimateRequests", id)
+    return null
   },
 })
